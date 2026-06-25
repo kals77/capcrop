@@ -1,0 +1,8 @@
+venv/
+.vs/
+__pycache__/
+*.pyc
+data/*.json
+.streamlit/
+*.egg-info/
+.DS_Store
